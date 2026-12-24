@@ -273,6 +273,33 @@ window.RECIPES = [
     "img": "img/8916bf4763.jpg"
   },
   {
+    "id": "tahini-bread",
+    "title": "Tahini Bread",
+    "category": "Baking",
+    "time": "About 35 min",
+    "yield": "1 loaf",
+    "intro": "A soft, nutty flourless loaf, whisked together in one bowl and lightly sweetened with honey.",
+    "ingredients": [
+      "5 eggs",
+      "90 g tahini, well stirred (6 Tbsp)",
+      "2 Tbsp honey or maple syrup",
+      "1 tsp baking powder",
+      "Pinch of salt",
+      "Sesame seeds, for the top (optional)"
+    ],
+    "steps": [
+      "Heat the oven to 175°C / 350°F. Grease a small loaf pan (about 20 × 9 cm) and line it with parchment.",
+      "Whisk the eggs and honey in a large bowl until frothy.",
+      "Whisk in the tahini until completely smooth.",
+      "Whisk in the baking powder and salt.",
+      "Pour into the pan and scatter over the sesame seeds, if using.",
+      "Bake 20–25 minutes, until golden brown on top and firm in the middle. If a skewer comes out wet, bake a little longer.",
+      "Let it cool a little, then turn it out and cool completely before slicing."
+    ],
+    "source": "Source: I Live in My Kitchen (YouTube). Completed from web — method, pan size, oven temperature and baking time filled in from a similar recipe at afooda.com.",
+    "img": "img/tahini-bread.jpg"
+  },
+  {
     "id": "protein-mayo-sauce",
     "title": "Protein Mayo-Style Sauce from Boiled Eggs",
     "category": "Sauces & Basics",
