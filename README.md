@@ -6,6 +6,7 @@ Live site: https://scopkate.github.io/kate-cooking-book/ (publishes itself from 
 - `img/`: one photo per recipe
 - `cook.js`: ingredient scaling and cook-mode timers
 - `index.html`: the page itself
+- `sw.js`, `manifest.json`, `icon-*.png`: home-screen app and offline copy. New recipes are saved offline automatically. A new code file must be added to `CORE` in `sw.js`.
 
 ## Add a recipe from screenshots
 
