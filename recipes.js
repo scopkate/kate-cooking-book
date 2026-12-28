@@ -117,6 +117,31 @@ window.RECIPES = [
     "img": "img/cb0efca018.jpg"
   },
   {
+    "id": "lemon-posset-brulee",
+    "title": "Lemon Posset Brûlée",
+    "category": "Baking",
+    "time": "About 20 min + 4 hours chilling",
+    "yield": "6 servings",
+    "intro": "A silky no-bake lemon cream under a crackly caramel top — just cream, sugar, and lemons, with no eggs or water bath.",
+    "ingredients": [
+      "480 ml heavy cream, at least 30% fat (2 cups)",
+      "135 g granulated sugar (2/3 cup)",
+      "1 Tbsp lemon zest",
+      "80 ml strained lemon juice (1/3 cup), from 4–5 lemons",
+      "2 Tbsp granulated sugar, for the brûlée top"
+    ],
+    "steps": [
+      "Zest and juice the lemons. To serve in lemon shells, halve 3–4 of them lengthwise after zesting, scoop out the pulp, and save the juice. Stand the shells in a muffin tin. Otherwise use 6 small ramekins.",
+      "Stir the cream, sugar, and lemon zest in a saucepan over medium-low to medium heat until the sugar dissolves, then simmer gently for 3–5 minutes. Don't let it boil over.",
+      "Take the pan off the heat and slowly whisk in the lemon juice. Never add it at a rolling boil, or the cream can curdle. It thickens as it cools.",
+      "Strain for a smoother finish, then pour into the shells or ramekins.",
+      "Chill for at least 4 hours, or overnight, until set.",
+      "Right before serving, sprinkle about 1 tsp sugar over each one and torch until golden and bubbling. Use a kitchen torch only — lemon shells can't go under the grill.",
+      "Let the top harden for 1–2 minutes, then serve."
+    ],
+    "img": "img/lemon-posset-brulee.jpg"
+  },
+  {
     "id": "basic-lemon-curd",
     "title": "Basic Lemon Curd",
     "category": "Sauces & Basics",
