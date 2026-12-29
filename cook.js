@@ -16,7 +16,7 @@ function formatAmount(n, metric) {
 // Every number is an amount, except sizes, percentages and temperatures (2 cm, 9-inch, 70%, 180°C).
 function scaleText(text, mult) {
   if (mult === 1) return text;
-  const re = new RegExp(`(?<![\\d./])(${AMOUNT})(?:([–-])(${AMOUNT}))?(?![\\d/])(?!\\s*(?:%|°|cm\\b|mm\\b|-?\\s?inch))`, "g");
+  const re = new RegExp(`(?<![\\d./])(${AMOUNT})(?:([–-])(${AMOUNT}))?(?!\\.?\\d|/)(?!(?:[–-]\\d[\\d.]*)?\\s*(?:%|°|cm\\b|mm\\b|-?\\s?inch))`, "g");
   return text.replace(re, (m, a, dash, b, at) => {
     const after = text.slice(at + m.length), metric = /^\s*(g|kg|ml|l|oz)\b/i.test(after);
     const f = (x) => formatAmount(toNumber(x) * mult, metric);

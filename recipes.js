@@ -380,6 +380,43 @@ window.RECIPES = [
     "img": "img/e99cf1dd57.jpg"
   },
   {
+    "id": "whole-wheat-beef-pelmeni",
+    "title": "Whole-Wheat Beef Pelmeni",
+    "original": "Цельнозерновые пельмени с говядиной",
+    "category": "Mains",
+    "time": "About 1 hr 30 min (incl. resting)",
+    "yield": "About 36 pelmeni",
+    "intro": "Juicy beef dumplings in a sturdy whole-wheat dough, kneaded by the stand mixer.",
+    "ingredients": [
+      "Dough — 200 g whole-wheat flour, plus 15–20 g for dusting",
+      "Dough — 105 ml boiling water",
+      "Dough — 28–30 g beaten egg (about 1/2 egg)",
+      "Dough — 10 ml neutral vegetable oil (2 tsp)",
+      "Dough — 2–2.5 g salt (1/3 tsp)",
+      "Filling — 300 g ground beef, ideally 15–20% fat",
+      "Filling — 50–60 ml ice-cold water or cold beef broth",
+      "Filling — 3 g salt (1/2 tsp)",
+      "Filling — 10–15 g butter, soft or frozen and grated (optional, for very lean beef)",
+      "Filling — pinch of ground black pepper, to taste",
+      "To cook — 1 tsp salt, plus a bay leaf (optional)",
+      "To serve — butter, sour cream, or herbs"
+    ],
+    "steps": [
+      "Start the dough: put the flour and salt in the mixer bowl. Mix with the paddle on speed 1 for 10 seconds.",
+      "With the mixer still on speed 1, pour in the boiling water in a thin stream. Mix for 30 seconds, until you have damp crumbs. Stop and let it cool slightly for 2–3 minutes.",
+      "Stir the beaten egg and oil together and pour into the bowl. Mix on speed 1 for 1 minute, until the dough starts to clump.",
+      "Switch to the dough hook and knead on speed 2 for 5 minutes, until you have a smooth, firm ball.",
+      "Knead briefly by hand, wrap in cling film, and rest at room temperature for 30–40 minutes.",
+      "Meanwhile, make the filling: put the beef in a bowl with the salt, the pepper, and the butter if using. Add the ice-cold water, in two additions if you like.",
+      "Mix hard for 2–3 minutes, slapping the meat against the bowl, until it absorbs all the water and turns sticky and even. Cover and keep in the fridge until the dough is ready.",
+      "Divide the dough in two and keep one half wrapped so it doesn't dry out. Roll out the other to 1.5–2 mm thick. Don't go thinner, because whole-wheat dough tears.",
+      "Cut out 5–6 cm circles with a glass or cutter. Put about 1 tsp of filling (10 g) in the centre of each, pinch the edges firmly into a half-moon, and join the two corners. If the edges won't stick, run a damp finger along them. Repeat with the second half.",
+      "Bring 1.5–2 litres of water to a boil with the salt and bay leaf. Add the pelmeni and stir gently so they don't stick to the bottom.",
+      "Once they float, turn the heat down to medium and cook for 6–8 minutes. Serve right away with butter, sour cream, or herbs."
+    ],
+    "img": "img/whole-wheat-beef-pelmeni.jpg"
+  },
+  {
     "id": "leek",
     "title": "Leek",
     "original": "כרישה",

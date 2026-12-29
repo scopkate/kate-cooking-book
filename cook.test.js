@@ -11,12 +11,13 @@ eq(s("1–2 pieces of ginger, halved", .5), "1/2–1 piece of ginger, halved");
 eq(s("Zest of 2 lemons", .5), "Zest of 1 lemon");
 eq(s("100 g 70% chocolate, in 2 cm chunks", 2), "200 g 70% chocolate, in 2 cm chunks");
 eq(s("1 Tbsp lemon zest", 3), "3 Tbsp lemon zest");
+eq(s("300 g beef, 15–20% fat, in 1.5–2 cm cubes", 2), "600 g beef, 15–20% fat, in 1.5–2 cm cubes");
 eq(s("Pinch of salt", 3), "Pinch of salt");
 eq(t("Bake 10–12 minutes, then rest 1 hour, 10 minutes more").map((x) => x.secs), [600, 3600]);
 eq(t("Keeps 2 weeks at 180°C"), []);
 eq([clock(599.2), clock(3661), clock(-1)], ["10:00", "1:01:01", "0:00"]);
 global.window = {}; require("./recipes.js");
-const R = window.RECIPES, cats = ["Breakfast", "Baking", "Soups", "Sides", "Sauces & Basics"];
+const R = window.RECIPES, cats = ["Breakfast", "Baking", "Soups", "Mains", "Sides", "Sauces & Basics"];
 eq(new Set(R.map((r) => r.id)).size, R.length);
 for (const r of R) {
   assert(cats.includes(r.category), r.id);

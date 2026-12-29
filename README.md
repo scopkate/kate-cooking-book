@@ -11,7 +11,7 @@ Live site: https://scopkate.github.io/kate-cooking-book/ (publishes itself from 
 ## Add a recipe from screenshots
 
 1. Copy the shape of an existing entry in `recipes.js`: `id`, `title` (short, English), `original` (optional Hebrew, Russian or other name), `category`, `time`, `yield`, `intro` (one sentence), `ingredients`, `steps`, `source` (optional), `img`.
-2. `category` is one of: Breakfast, Baking, Soups, Sides, Sauces & Basics.
+2. `category` is one of: Breakfast, Baking, Soups, Mains, Sides, Sauces & Basics.
 3. Ingredients in g/ml. A converted cup amount stays in brackets: `145 g almond flour (1 1/2 cups)`. Small spoon amounts stay as Tbsp/tsp. Start with the number, because scaling reads it.
 4. Write times as `10–12 minutes`, because cook mode turns them into timers.
 5. Never guess an unreadable or missing amount. Ask Kate.
