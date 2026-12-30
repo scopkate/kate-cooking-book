@@ -37,13 +37,37 @@ function clock(secs) {
   const s = Math.max(0, Math.ceil(secs)), two = (n) => String(n).padStart(2, "0");
   return s >= 3600 ? `${Math.floor(s / 3600)}:${two(Math.floor(s / 60) % 60)}:${two(s % 60)}` : `${Math.floor(s / 60)}:${two(s % 60)}`;
 }
-function beep(ctx) {
-  navigator.vibrate?.([400, 200, 400, 200, 400]);
-  if (!ctx) return;
-  for (let i = 0; i < 6; i++) {
-    const o = ctx.createOscillator(), g = ctx.createGain(), at = ctx.currentTime + i * 0.5;
-    o.frequency.value = 880; g.gain.value = 0.3;
-    o.connect(g).connect(ctx.destination); o.start(at); o.stop(at + 0.25);
-  }
+// Sounds are built here, not loaded: Safari won't play audio files served by the offline worker.
+function wavUrl(secs, wave) {
+  const rate = 22050, n = Math.round(rate * secs), v = new DataView(new ArrayBuffer(44 + n * 2));
+  const text = (at, t) => [...t].forEach((c, i) => v.setUint8(at + i, c.charCodeAt(0)));
+  text(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); text(8, "WAVEfmt "); v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true); v.setUint16(22, 1, true); v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true);
+  v.setUint16(32, 2, true); v.setUint16(34, 16, true); text(36, "data"); v.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, wave(i / rate) * 32767, true);
+  return URL.createObjectURL(new Blob([v], { type: "audio/wav" }));
 }
-if (typeof module !== "undefined") module.exports = { scaleText, findTimers, clock };
+// Four quick high beeps, then a pause, on repeat.
+function alarmWave(t) {
+  const at = t % 0.2;
+  if (t > 0.8 || at > 0.12) return 0;
+  const fade = Math.min(1, at / 0.005, (0.12 - at) / 0.005), a = 2 * Math.PI * 1047 * t;
+  return fade * (0.6 * Math.sin(a) + 0.25 * Math.sin(2 * a) + 0.1 * Math.sin(3 * a));
+}
+// iPhone only lets a page ring later if the same player was started by a tap, so it plays silence until then.
+function createAlarm() {
+  const player = new Audio(), urls = { silence: wavUrl(1, () => 0), alarm: wavUrl(1.4, alarmWave) };
+  let current = null;
+  player.loop = true;
+  return {
+    play(kind) {
+      if (kind === current && !player.paused) return;
+      current = kind;
+      player.src = urls[kind];
+      player.play().catch(() => {});
+      if (kind === "alarm") navigator.vibrate?.([400, 200, 400, 200, 400]);
+    },
+    stop() { current = null; player.pause(); },
+  };
+}
+if (typeof module !== "undefined") module.exports = { scaleText, findTimers, clock, alarmWave };
